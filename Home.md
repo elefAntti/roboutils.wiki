@@ -25,6 +25,7 @@ The robot-simulator channel is the same as remote-robot channel. Thus the robot 
    * Maze solver (wall follower)
    * Scan environment (pivot and record a measurement, find minimum/maximum)
    * Align to wall using ultrasound
+   * Align to an edge with light sensor
 4. Improved teleoperation
    * Visualise sensor readings
    * Log taking from GUI
